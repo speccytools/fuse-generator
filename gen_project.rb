@@ -12,7 +12,7 @@ PROJECT_PATH = File.expand_path('FuseGenerator.xcodeproj', __dir__)
 PROJECT_DIR  = File.expand_path(__dir__)
 
 LIBSPEC_SOURCES = %w[
-  buffer.c bzip2.c creator.c crypto.c csw.c dck.c ide.c libspectrum.c
+  buffer.c bzip2.c creator.c crypto.c csw.c dck.c file.c ide.c libspectrum.c
   memory.c microdrive.c mmc.c plusd.c pzx_read.c rzx.c sna.c snapshot.c
   snp.c sp.c symbol_table.c szx.c tap.c tape.c tape_block.c timings.c
   tzx_read.c tzx_write.c utilities.c warajevo_read.c wav.c z80.c z80em.c

@@ -41,6 +41,7 @@
 		41B9041F04F2893DB9DAD969 /* libspectrum.c in Sources */ = {isa = PBXBuildFile; fileRef = 976F15E91EBFE255E71A8874 /* libspectrum.c */; };
 		42FE93AD39890AED02B0397A /* tzx_read.c in Sources */ = {isa = PBXBuildFile; fileRef = 20754D8F4489EED5EF355F14 /* tzx_read.c */; };
 		477BCF083EA48B2564D323A8 /* zlib.c in Sources */ = {isa = PBXBuildFile; fileRef = E2A9FC7F58C94043055BB19F /* zlib.c */; };
+		C14151FAF44B8AC3803AA59C /* file.c in Sources */ = {isa = PBXBuildFile; fileRef = BA9E4991A4486C1766451C8A /* file.c */; };
 		4A1C877B9AF81C27E8A9D74C /* pzx_read.c in Sources */ = {isa = PBXBuildFile; fileRef = A78508A52445249FE26486AB /* pzx_read.c */; };
 		4AF700F8F988EDF8E07F4142 /* rzx.c in Sources */ = {isa = PBXBuildFile; fileRef = 3451B24E1E1C9484E5CBD982 /* rzx.c */; };
 		4CC72290B9F936D998B6F7A4 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4A1878067E18ED54A1281158 /* CoreGraphics.framework */; };
@@ -110,6 +111,7 @@
 		E639A5CB5BC8EB0E7C46D7B0 /* tape_block.c in Sources */ = {isa = PBXBuildFile; fileRef = 3FC787B692D6560F6B24EC1C /* tape_block.c */; };
 		E8F2F1E71519894BDAEA617D /* JWSpectrumScreen.m in Sources */ = {isa = PBXBuildFile; fileRef = 765485F634929FA997707244 /* JWSpectrumScreen.m */; };
 		EAE79CE372EB9618C71C3503 /* zlib.c in Sources */ = {isa = PBXBuildFile; fileRef = E2A9FC7F58C94043055BB19F /* zlib.c */; };
+		A8921E6B74424AB8056E6061 /* file.c in Sources */ = {isa = PBXBuildFile; fileRef = BA9E4991A4486C1766451C8A /* file.c */; };
 		EFBD0093AF69A2FB90797281 /* LibspectrumSCRExtractor.m in Sources */ = {isa = PBXBuildFile; fileRef = 64A51B336F1E452B905750E9 /* LibspectrumSCRExtractor.m */; };
 		F37A271D78B59C5C90FDEF6E /* ide.c in Sources */ = {isa = PBXBuildFile; fileRef = A22922693A9D8EA033AA6345 /* ide.c */; };
 		F76C4AD8161040219D6DFA35 /* garray.c in Sources */ = {isa = PBXBuildFile; fileRef = A1DB19E5C7C840F8BC06AE55 /* garray.c */; };
@@ -241,6 +243,7 @@
 		DB704D5FE1A0F5F09A8BD4D7 /* z80em.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; path = z80em.c; sourceTree = "<group>"; };
 		E211096E3C2C99B0C016D63A /* symbol_table.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; path = symbol_table.c; sourceTree = "<group>"; };
 		E2A9FC7F58C94043055BB19F /* zlib.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; path = zlib.c; sourceTree = "<group>"; };
+		BA9E4991A4486C1766451C8A /* file.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; path = file.c; sourceTree = "<group>"; };
 		E6CF1CB94EABAFE0BE444628 /* QuickLookUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuickLookUI.framework; path = System/Library/Frameworks/QuickLookUI.framework; sourceTree = SDKROOT; };
 		F681EB3287BA2EF4A05D0ACA /* z80.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; path = z80.c; sourceTree = "<group>"; };
 		F946238C52A8088320605510 /* PixelData.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = PixelData.h; sourceTree = "<group>"; };
@@ -385,6 +388,7 @@
 				DB704D5FE1A0F5F09A8BD4D7 /* z80em.c */,
 				D1E36E077C2F1F9F74D9419C /* zip.c */,
 				E2A9FC7F58C94043055BB19F /* zlib.c */,
+				BA9E4991A4486C1766451C8A /* file.c */,
 				2F927E3374649AFB4B1877ED /* zxs.c */,
 			);
 			name = libspectrum;
@@ -580,6 +584,7 @@
 				9B14039F55A4B2D4A2153260 /* z80em.c in Sources */,
 				23B00CE803A2CD7738144297 /* zip.c in Sources */,
 				EAE79CE372EB9618C71C3503 /* zlib.c in Sources */,
+				A8921E6B74424AB8056E6061 /* file.c in Sources */,
 				19894896634FD86BCB5DD5B4 /* zxs.c in Sources */,
 				F76C4AD8161040219D6DFA35 /* garray.c in Sources */,
 				C151C3B4C8093D0772E6FC45 /* ghash.c in Sources */,
@@ -634,6 +639,7 @@
 				4D240E67DA18DB58C448932D /* z80em.c in Sources */,
 				81F9CE9F7AF285647AB8008B /* zip.c in Sources */,
 				477BCF083EA48B2564D323A8 /* zlib.c in Sources */,
+				C14151FAF44B8AC3803AA59C /* file.c in Sources */,
 				5F3362B436B33F413AF39D83 /* zxs.c in Sources */,
 				5C8226716AF1285ECC4C6203 /* garray.c in Sources */,
 				64C4AF8A541987627BB238F9 /* ghash.c in Sources */,
