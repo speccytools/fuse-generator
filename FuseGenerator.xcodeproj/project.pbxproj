@@ -7,6 +7,24 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		F1101006000000000000008 /* tzx_pzx.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000008 /* tzx_pzx.c */; };
+		F1101005000000000000008 /* tzx_pzx.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000008 /* tzx_pzx.c */; };
+		F1101006000000000000007 /* tape_text.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000007 /* tape_text.c */; };
+		F1101005000000000000007 /* tape_text.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000007 /* tape_text.c */; };
+		F1101006000000000000006 /* tap_pzx.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000006 /* tap_pzx.c */; };
+		F1101005000000000000006 /* tap_pzx.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000006 /* tap_pzx.c */; };
+		F1101006000000000000005 /* pzx_write_validate.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000005 /* pzx_write_validate.c */; };
+		F1101005000000000000005 /* pzx_write_validate.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000005 /* pzx_write_validate.c */; };
+		F1101006000000000000004 /* pzx_write_playback.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000004 /* pzx_write_playback.c */; };
+		F1101005000000000000004 /* pzx_write_playback.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000004 /* pzx_write_playback.c */; };
+		F1101006000000000000003 /* pzx_write_plan.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000003 /* pzx_write_plan.c */; };
+		F1101005000000000000003 /* pzx_write_plan.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000003 /* pzx_write_plan.c */; };
+		F1101006000000000000002 /* pzx_write.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000002 /* pzx_write.c */; };
+		F1101005000000000000002 /* pzx_write.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000002 /* pzx_write.c */; };
+		F1101006000000000000001 /* pzx.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000001 /* pzx.c */; };
+		F1101005000000000000001 /* pzx.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000001 /* pzx.c */; };
+		F1101006000000000000000 /* csw_write.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000000 /* csw_write.c */; };
+		F1101005000000000000000 /* csw_write.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000000 /* csw_write.c */; };
 		009BE08B476A79140F38A46A /* LibspectrumSCRExtractor.m in Sources */ = {isa = PBXBuildFile; fileRef = 64A51B336F1E452B905750E9 /* LibspectrumSCRExtractor.m */; };
 		00FBAA1805E9337F1951EC55 /* crypto.c in Sources */ = {isa = PBXBuildFile; fileRef = 76EEDB6B4ACCE2FD6E655E91 /* crypto.c */; };
 		01AD97E7BF39998A90DADD98 /* timings.c in Sources */ = {isa = PBXBuildFile; fileRef = 1B20E6E3DD7253F725C7D79B /* timings.c */; };
@@ -171,6 +189,15 @@
 /* End PBXBuildRule section */
 
 /* Begin PBXFileReference section */
+		F11010040000000000000008 /* tzx_pzx.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/tzx_pzx.c; sourceTree = SOURCE_ROOT; };
+		F11010040000000000000007 /* tape_text.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/tape_text.c; sourceTree = SOURCE_ROOT; };
+		F11010040000000000000006 /* tap_pzx.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/tap_pzx.c; sourceTree = SOURCE_ROOT; };
+		F11010040000000000000005 /* pzx_write_validate.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/pzx_write_validate.c; sourceTree = SOURCE_ROOT; };
+		F11010040000000000000004 /* pzx_write_playback.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/pzx_write_playback.c; sourceTree = SOURCE_ROOT; };
+		F11010040000000000000003 /* pzx_write_plan.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/pzx_write_plan.c; sourceTree = SOURCE_ROOT; };
+		F11010040000000000000002 /* pzx_write.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/pzx_write.c; sourceTree = SOURCE_ROOT; };
+		F11010040000000000000001 /* pzx.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/pzx.c; sourceTree = SOURCE_ROOT; };
+		F11010040000000000000000 /* csw_write.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/csw_write.c; sourceTree = SOURCE_ROOT; };
 		06F6CF12B3976FDAED7F0C5E /* tape_accessors.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = tape_accessors.txt; sourceTree = "<group>"; };
 		0DF94DC0CB72D79E8E313641 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		1023F19C235509902ED6A45D /* FusePreviewProvider.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = FusePreviewProvider.m; sourceTree = "<group>"; };
@@ -554,6 +581,15 @@
 				BC4D84CCD90D090AF773075D /* creator.c in Sources */,
 				AF3B2A49F130DF07FB040A65 /* crypto.c in Sources */,
 				54826B0691F877E2451FB5EF /* csw.c in Sources */,
+				F1101005000000000000008 /* tzx_pzx.c in Sources */,
+				F1101005000000000000007 /* tape_text.c in Sources */,
+				F1101005000000000000006 /* tap_pzx.c in Sources */,
+				F1101005000000000000005 /* pzx_write_validate.c in Sources */,
+				F1101005000000000000004 /* pzx_write_playback.c in Sources */,
+				F1101005000000000000003 /* pzx_write_plan.c in Sources */,
+				F1101005000000000000002 /* pzx_write.c in Sources */,
+				F1101005000000000000001 /* pzx.c in Sources */,
+				F1101005000000000000000 /* csw_write.c in Sources */,
 				78C3CC5B73C664D73C86B290 /* dck.c in Sources */,
 				25F14F53BEC14062999AF6A8 /* ide.c in Sources */,
 				41B9041F04F2893DB9DAD969 /* libspectrum.c in Sources */,
@@ -609,6 +645,15 @@
 				39CAB6F0D75D5D348B960631 /* creator.c in Sources */,
 				00FBAA1805E9337F1951EC55 /* crypto.c in Sources */,
 				896D59AE78D62DE8851BDE07 /* csw.c in Sources */,
+				F1101006000000000000008 /* tzx_pzx.c in Sources */,
+				F1101006000000000000007 /* tape_text.c in Sources */,
+				F1101006000000000000006 /* tap_pzx.c in Sources */,
+				F1101006000000000000005 /* pzx_write_validate.c in Sources */,
+				F1101006000000000000004 /* pzx_write_playback.c in Sources */,
+				F1101006000000000000003 /* pzx_write_plan.c in Sources */,
+				F1101006000000000000002 /* pzx_write.c in Sources */,
+				F1101006000000000000001 /* pzx.c in Sources */,
+				F1101006000000000000000 /* csw_write.c in Sources */,
 				040F6DAFEFDA0EC4F279F0B8 /* dck.c in Sources */,
 				F37A271D78B59C5C90FDEF6E /* ide.c in Sources */,
 				2CAD945FCD39D7D0D95B95E2 /* libspectrum.c in Sources */,
