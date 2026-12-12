@@ -7,6 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		F11019050000000000000000 /* ezx.c in Sources */ = {isa = PBXBuildFile; fileRef = F11019040000000000000000 /* ezx.c */; };
+		F11019060000000000000000 /* ezx.c in Sources */ = {isa = PBXBuildFile; fileRef = F11019040000000000000000 /* ezx.c */; };
+		F11019050000000000000001 /* filesystem.c in Sources */ = {isa = PBXBuildFile; fileRef = F11019040000000000000001 /* filesystem.c */; };
+		F11019060000000000000001 /* filesystem.c in Sources */ = {isa = PBXBuildFile; fileRef = F11019040000000000000001 /* filesystem.c */; };
+		F11019050000000000000002 /* wav_pcm.c in Sources */ = {isa = PBXBuildFile; fileRef = F11019040000000000000002 /* wav_pcm.c */; };
+		F11019060000000000000002 /* wav_pcm.c in Sources */ = {isa = PBXBuildFile; fileRef = F11019040000000000000002 /* wav_pcm.c */; };
+		F11019050000000000000003 /* wav_write.c in Sources */ = {isa = PBXBuildFile; fileRef = F11019040000000000000003 /* wav_write.c */; };
+		F11019060000000000000003 /* wav_write.c in Sources */ = {isa = PBXBuildFile; fileRef = F11019040000000000000003 /* wav_write.c */; };
 		F1101006000000000000008 /* tzx_pzx.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000008 /* tzx_pzx.c */; };
 		F1101005000000000000008 /* tzx_pzx.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000008 /* tzx_pzx.c */; };
 		F1101006000000000000007 /* tape_text.c in Sources */ = {isa = PBXBuildFile; fileRef = F11010040000000000000007 /* tape_text.c */; };
@@ -189,6 +197,10 @@
 /* End PBXBuildRule section */
 
 /* Begin PBXFileReference section */
+		F11019040000000000000000 /* ezx.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/ezx.c; sourceTree = SOURCE_ROOT; };
+		F11019040000000000000001 /* filesystem.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/filesystem.c; sourceTree = SOURCE_ROOT; };
+		F11019040000000000000002 /* wav_pcm.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/wav_pcm.c; sourceTree = SOURCE_ROOT; };
+		F11019040000000000000003 /* wav_write.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/wav_write.c; sourceTree = SOURCE_ROOT; };
 		F11010040000000000000008 /* tzx_pzx.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/tzx_pzx.c; sourceTree = SOURCE_ROOT; };
 		F11010040000000000000007 /* tape_text.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/tape_text.c; sourceTree = SOURCE_ROOT; };
 		F11010040000000000000006 /* tap_pzx.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ../libspectrum/tap_pzx.c; sourceTree = SOURCE_ROOT; };
@@ -573,6 +585,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F11019060000000000000003 /* wav_write.c in Sources */,
+				F11019060000000000000002 /* wav_pcm.c in Sources */,
+				F11019060000000000000001 /* filesystem.c in Sources */,
+				F11019060000000000000000 /* ezx.c in Sources */,
 				8CA2E048F74BFDBCB905206C /* FuseThumbnailProvider.m in Sources */,
 				E61ADF094605EBA0922A9D53 /* tape_accessors.txt in Sources */,
 				DE6AE87E46A6D393788BA4C6 /* snap_accessors.txt in Sources */,
@@ -637,6 +653,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F11019050000000000000003 /* wav_write.c in Sources */,
+				F11019050000000000000002 /* wav_pcm.c in Sources */,
+				F11019050000000000000001 /* filesystem.c in Sources */,
+				F11019050000000000000000 /* ezx.c in Sources */,
 				11C0F1392B6F5826BB09B29D /* FusePreviewProvider.m in Sources */,
 				C871FAB809ECED815ED466F5 /* tape_accessors.txt in Sources */,
 				951AE78AC9E00F0018D0040A /* snap_accessors.txt in Sources */,

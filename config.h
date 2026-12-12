@@ -88,6 +88,9 @@
 /* Version number of package */
 #define VERSION "1.4.4"
 
+/* Defined if the macOS WAV internals are selected */
+#define WAV_INTERNAL_MACOS 1
+
 /* Define to 1 if your processor stores words with the most significant byte
    first (like Motorola and SPARC, unlike Intel and VAX). */
 #ifdef __BIG_ENDIAN__
